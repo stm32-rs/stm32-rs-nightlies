@@ -1,0 +1,1147 @@
+#[repr(C)]
+#[derive(Debug)]
+///Register block
+pub struct RegisterBlock {
+    _reserved0: [u8; 0x20],
+    tzsc_privcfgr1: TZSC_PRIVCFGR1,
+    tzsc_privcfgr2: TZSC_PRIVCFGR2,
+    tzsc_privcfgr3: TZSC_PRIVCFGR3,
+    _reserved3: [u8; 0x44],
+    tzsc_mpcwm4acfgr: TZSC_MPCWM4ACFGR,
+    tzsc_mpcwm4ar: TZSC_MPCWM4AR,
+    tzsc_mpcwm4bcfgr: TZSC_MPCWM4BCFGR,
+    tzsc_mpcwm4br: TZSC_MPCWM4BR,
+    _reserved7: [u8; 0x0180],
+    mpcbb1_privcfgr0: MPCBB1_PRIVCFGR0,
+    mpcbb1_privcfgr1: MPCBB1_PRIVCFGR1,
+    mpcbb1_privcfgr2: MPCBB1_PRIVCFGR2,
+    mpcbb1_privcfgr3: MPCBB1_PRIVCFGR3,
+    mpcbb1_privcfgr4: MPCBB1_PRIVCFGR4,
+    mpcbb1_privcfgr5: MPCBB1_PRIVCFGR5,
+    mpcbb1_privcfgr6: MPCBB1_PRIVCFGR6,
+    mpcbb1_privcfgr7: MPCBB1_PRIVCFGR7,
+    mpcbb1_privcfgr8: MPCBB1_PRIVCFGR8,
+    mpcbb1_privcfgr9: MPCBB1_PRIVCFGR9,
+    mpcbb1_privcfgr10: MPCBB1_PRIVCFGR10,
+    mpcbb1_privcfgr11: MPCBB1_PRIVCFGR11,
+    mpcbb1_privcfgr12: MPCBB1_PRIVCFGR12,
+    mpcbb1_privcfgr13: MPCBB1_PRIVCFGR13,
+    mpcbb1_privcfgr14: MPCBB1_PRIVCFGR14,
+    mpcbb1_privcfgr15: MPCBB1_PRIVCFGR15,
+    mpcbb1_privcfgr16: MPCBB1_PRIVCFGR16,
+    mpcbb1_privcfgr17: MPCBB1_PRIVCFGR17,
+    mpcbb1_privcfgr18: MPCBB1_PRIVCFGR18,
+    mpcbb1_privcfgr19: MPCBB1_PRIVCFGR19,
+    mpcbb1_privcfgr20: MPCBB1_PRIVCFGR20,
+    mpcbb1_privcfgr21: MPCBB1_PRIVCFGR21,
+    mpcbb1_privcfgr22: MPCBB1_PRIVCFGR22,
+    mpcbb1_privcfgr23: MPCBB1_PRIVCFGR23,
+    mpcbb1_privcfgr24: MPCBB1_PRIVCFGR24,
+    mpcbb1_privcfgr25: MPCBB1_PRIVCFGR25,
+    mpcbb1_privcfgr26: MPCBB1_PRIVCFGR26,
+    mpcbb1_privcfgr27: MPCBB1_PRIVCFGR27,
+    mpcbb1_privcfgr28: MPCBB1_PRIVCFGR28,
+    mpcbb1_privcfgr29: MPCBB1_PRIVCFGR29,
+    mpcbb1_privcfgr30: MPCBB1_PRIVCFGR30,
+    mpcbb1_privcfgr31: MPCBB1_PRIVCFGR31,
+    _reserved39: [u8; 0x0380],
+    mpcbb2_privcfgr0: MPCBB2_PRIVCFGR0,
+    mpcbb2_privcfgr1: MPCBB2_PRIVCFGR1,
+    mpcbb2_privcfgr2: MPCBB2_PRIVCFGR2,
+    mpcbb2_privcfgr3: MPCBB2_PRIVCFGR3,
+    mpcbb2_privcfgr4: MPCBB2_PRIVCFGR4,
+    mpcbb2_privcfgr5: MPCBB2_PRIVCFGR5,
+    mpcbb2_privcfgr6: MPCBB2_PRIVCFGR6,
+    mpcbb2_privcfgr7: MPCBB2_PRIVCFGR7,
+    mpcbb2_privcfgr8: MPCBB2_PRIVCFGR8,
+    mpcbb2_privcfgr9: MPCBB2_PRIVCFGR9,
+    mpcbb2_privcfgr10: MPCBB2_PRIVCFGR10,
+    mpcbb2_privcfgr11: MPCBB2_PRIVCFGR11,
+    mpcbb2_privcfgr12: MPCBB2_PRIVCFGR12,
+    mpcbb2_privcfgr13: MPCBB2_PRIVCFGR13,
+    mpcbb2_privcfgr14: MPCBB2_PRIVCFGR14,
+    mpcbb2_privcfgr15: MPCBB2_PRIVCFGR15,
+    mpcbb2_privcfgr16: MPCBB2_PRIVCFGR16,
+    mpcbb2_privcfgr17: MPCBB2_PRIVCFGR17,
+    mpcbb2_privcfgr18: MPCBB2_PRIVCFGR18,
+    mpcbb2_privcfgr19: MPCBB2_PRIVCFGR19,
+    mpcbb2_privcfgr20: MPCBB2_PRIVCFGR20,
+    mpcbb2_privcfgr21: MPCBB2_PRIVCFGR21,
+    mpcbb2_privcfgr22: MPCBB2_PRIVCFGR22,
+    mpcbb2_privcfgr23: MPCBB2_PRIVCFGR23,
+    mpcbb2_privcfgr24: MPCBB2_PRIVCFGR24,
+    mpcbb2_privcfgr25: MPCBB2_PRIVCFGR25,
+    mpcbb2_privcfgr26: MPCBB2_PRIVCFGR26,
+    mpcbb2_privcfgr27: MPCBB2_PRIVCFGR27,
+    mpcbb2_privcfgr28: MPCBB2_PRIVCFGR28,
+    mpcbb2_privcfgr29: MPCBB2_PRIVCFGR29,
+    mpcbb2_privcfgr30: MPCBB2_PRIVCFGR30,
+    mpcbb2_privcfgr31: MPCBB2_PRIVCFGR31,
+}
+impl RegisterBlock {
+    ///0x20 - GTZC1 TZSC privilege configuration register 1
+    #[inline(always)]
+    pub const fn tzsc_privcfgr1(&self) -> &TZSC_PRIVCFGR1 {
+        &self.tzsc_privcfgr1
+    }
+    ///0x24 - GTZC1 TZSC privilege configuration register 2
+    #[inline(always)]
+    pub const fn tzsc_privcfgr2(&self) -> &TZSC_PRIVCFGR2 {
+        &self.tzsc_privcfgr2
+    }
+    ///0x28 - GTZC1 TZSC privilege configuration register 3
+    #[inline(always)]
+    pub const fn tzsc_privcfgr3(&self) -> &TZSC_PRIVCFGR3 {
+        &self.tzsc_privcfgr3
+    }
+    ///0x70 - GTZC1 TZSC BKPSRAM sub-region A watermark configuration register
+    #[inline(always)]
+    pub const fn tzsc_mpcwm4acfgr(&self) -> &TZSC_MPCWM4ACFGR {
+        &self.tzsc_mpcwm4acfgr
+    }
+    ///0x74 - GTZC1 TZSC BKPSRAM sub-region A watermark register
+    #[inline(always)]
+    pub const fn tzsc_mpcwm4ar(&self) -> &TZSC_MPCWM4AR {
+        &self.tzsc_mpcwm4ar
+    }
+    ///0x78 - GTZC1 TZSC BKPSRAM sub-region B watermark configuration register
+    #[inline(always)]
+    pub const fn tzsc_mpcwm4bcfgr(&self) -> &TZSC_MPCWM4BCFGR {
+        &self.tzsc_mpcwm4bcfgr
+    }
+    ///0x7c - GTZC1 TZSC BKPSRAM sub-region B watermark register
+    #[inline(always)]
+    pub const fn tzsc_mpcwm4br(&self) -> &TZSC_MPCWM4BR {
+        &self.tzsc_mpcwm4br
+    }
+    ///0x200 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 0 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr0(&self) -> &MPCBB1_PRIVCFGR0 {
+        &self.mpcbb1_privcfgr0
+    }
+    ///0x204 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 1 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr1(&self) -> &MPCBB1_PRIVCFGR1 {
+        &self.mpcbb1_privcfgr1
+    }
+    ///0x208 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 2 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr2(&self) -> &MPCBB1_PRIVCFGR2 {
+        &self.mpcbb1_privcfgr2
+    }
+    ///0x20c - GTZC1 SRAM1 MPCBB privileged configuration for super-block 3 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr3(&self) -> &MPCBB1_PRIVCFGR3 {
+        &self.mpcbb1_privcfgr3
+    }
+    ///0x210 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 4 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr4(&self) -> &MPCBB1_PRIVCFGR4 {
+        &self.mpcbb1_privcfgr4
+    }
+    ///0x214 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 5 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr5(&self) -> &MPCBB1_PRIVCFGR5 {
+        &self.mpcbb1_privcfgr5
+    }
+    ///0x218 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 6 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr6(&self) -> &MPCBB1_PRIVCFGR6 {
+        &self.mpcbb1_privcfgr6
+    }
+    ///0x21c - GTZC1 SRAM1 MPCBB privileged configuration for super-block 7 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr7(&self) -> &MPCBB1_PRIVCFGR7 {
+        &self.mpcbb1_privcfgr7
+    }
+    ///0x220 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 8 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr8(&self) -> &MPCBB1_PRIVCFGR8 {
+        &self.mpcbb1_privcfgr8
+    }
+    ///0x224 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 9 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr9(&self) -> &MPCBB1_PRIVCFGR9 {
+        &self.mpcbb1_privcfgr9
+    }
+    ///0x228 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 10 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr10(&self) -> &MPCBB1_PRIVCFGR10 {
+        &self.mpcbb1_privcfgr10
+    }
+    ///0x22c - GTZC1 SRAM1 MPCBB privileged configuration for super-block 11 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr11(&self) -> &MPCBB1_PRIVCFGR11 {
+        &self.mpcbb1_privcfgr11
+    }
+    ///0x230 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 12 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr12(&self) -> &MPCBB1_PRIVCFGR12 {
+        &self.mpcbb1_privcfgr12
+    }
+    ///0x234 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 13 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr13(&self) -> &MPCBB1_PRIVCFGR13 {
+        &self.mpcbb1_privcfgr13
+    }
+    ///0x238 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 14 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr14(&self) -> &MPCBB1_PRIVCFGR14 {
+        &self.mpcbb1_privcfgr14
+    }
+    ///0x23c - GTZC1 SRAM1 MPCBB privileged configuration for super-block 15 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr15(&self) -> &MPCBB1_PRIVCFGR15 {
+        &self.mpcbb1_privcfgr15
+    }
+    ///0x240 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 16 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr16(&self) -> &MPCBB1_PRIVCFGR16 {
+        &self.mpcbb1_privcfgr16
+    }
+    ///0x244 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 17 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr17(&self) -> &MPCBB1_PRIVCFGR17 {
+        &self.mpcbb1_privcfgr17
+    }
+    ///0x248 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 18 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr18(&self) -> &MPCBB1_PRIVCFGR18 {
+        &self.mpcbb1_privcfgr18
+    }
+    ///0x24c - GTZC1 SRAM1 MPCBB privileged configuration for super-block 19 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr19(&self) -> &MPCBB1_PRIVCFGR19 {
+        &self.mpcbb1_privcfgr19
+    }
+    ///0x250 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 20 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr20(&self) -> &MPCBB1_PRIVCFGR20 {
+        &self.mpcbb1_privcfgr20
+    }
+    ///0x254 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 21 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr21(&self) -> &MPCBB1_PRIVCFGR21 {
+        &self.mpcbb1_privcfgr21
+    }
+    ///0x258 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 22 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr22(&self) -> &MPCBB1_PRIVCFGR22 {
+        &self.mpcbb1_privcfgr22
+    }
+    ///0x25c - GTZC1 SRAM1 MPCBB privileged configuration for super-block 23 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr23(&self) -> &MPCBB1_PRIVCFGR23 {
+        &self.mpcbb1_privcfgr23
+    }
+    ///0x260 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 24 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr24(&self) -> &MPCBB1_PRIVCFGR24 {
+        &self.mpcbb1_privcfgr24
+    }
+    ///0x264 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 25 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr25(&self) -> &MPCBB1_PRIVCFGR25 {
+        &self.mpcbb1_privcfgr25
+    }
+    ///0x268 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 26 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr26(&self) -> &MPCBB1_PRIVCFGR26 {
+        &self.mpcbb1_privcfgr26
+    }
+    ///0x26c - GTZC1 SRAM1 MPCBB privileged configuration for super-block 27 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr27(&self) -> &MPCBB1_PRIVCFGR27 {
+        &self.mpcbb1_privcfgr27
+    }
+    ///0x270 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 28 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr28(&self) -> &MPCBB1_PRIVCFGR28 {
+        &self.mpcbb1_privcfgr28
+    }
+    ///0x274 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 29 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr29(&self) -> &MPCBB1_PRIVCFGR29 {
+        &self.mpcbb1_privcfgr29
+    }
+    ///0x278 - GTZC1 SRAM1 MPCBB privileged configuration for super-block 30 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr30(&self) -> &MPCBB1_PRIVCFGR30 {
+        &self.mpcbb1_privcfgr30
+    }
+    ///0x27c - GTZC1 SRAM1 MPCBB privileged configuration for super-block 31 register
+    #[inline(always)]
+    pub const fn mpcbb1_privcfgr31(&self) -> &MPCBB1_PRIVCFGR31 {
+        &self.mpcbb1_privcfgr31
+    }
+    ///0x600 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 0 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr0(&self) -> &MPCBB2_PRIVCFGR0 {
+        &self.mpcbb2_privcfgr0
+    }
+    ///0x604 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 1 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr1(&self) -> &MPCBB2_PRIVCFGR1 {
+        &self.mpcbb2_privcfgr1
+    }
+    ///0x608 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 2 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr2(&self) -> &MPCBB2_PRIVCFGR2 {
+        &self.mpcbb2_privcfgr2
+    }
+    ///0x60c - GTZC1 SRAM2 MPCBB privileged configuration for super-block 3 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr3(&self) -> &MPCBB2_PRIVCFGR3 {
+        &self.mpcbb2_privcfgr3
+    }
+    ///0x610 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 4 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr4(&self) -> &MPCBB2_PRIVCFGR4 {
+        &self.mpcbb2_privcfgr4
+    }
+    ///0x614 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 5 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr5(&self) -> &MPCBB2_PRIVCFGR5 {
+        &self.mpcbb2_privcfgr5
+    }
+    ///0x618 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 6 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr6(&self) -> &MPCBB2_PRIVCFGR6 {
+        &self.mpcbb2_privcfgr6
+    }
+    ///0x61c - GTZC1 SRAM2 MPCBB privileged configuration for super-block 7 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr7(&self) -> &MPCBB2_PRIVCFGR7 {
+        &self.mpcbb2_privcfgr7
+    }
+    ///0x620 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 8 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr8(&self) -> &MPCBB2_PRIVCFGR8 {
+        &self.mpcbb2_privcfgr8
+    }
+    ///0x624 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 9 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr9(&self) -> &MPCBB2_PRIVCFGR9 {
+        &self.mpcbb2_privcfgr9
+    }
+    ///0x628 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 10 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr10(&self) -> &MPCBB2_PRIVCFGR10 {
+        &self.mpcbb2_privcfgr10
+    }
+    ///0x62c - GTZC1 SRAM2 MPCBB privileged configuration for super-block 11 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr11(&self) -> &MPCBB2_PRIVCFGR11 {
+        &self.mpcbb2_privcfgr11
+    }
+    ///0x630 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 12 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr12(&self) -> &MPCBB2_PRIVCFGR12 {
+        &self.mpcbb2_privcfgr12
+    }
+    ///0x634 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 13 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr13(&self) -> &MPCBB2_PRIVCFGR13 {
+        &self.mpcbb2_privcfgr13
+    }
+    ///0x638 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 14 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr14(&self) -> &MPCBB2_PRIVCFGR14 {
+        &self.mpcbb2_privcfgr14
+    }
+    ///0x63c - GTZC1 SRAM2 MPCBB privileged configuration for super-block 15 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr15(&self) -> &MPCBB2_PRIVCFGR15 {
+        &self.mpcbb2_privcfgr15
+    }
+    ///0x640 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 16 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr16(&self) -> &MPCBB2_PRIVCFGR16 {
+        &self.mpcbb2_privcfgr16
+    }
+    ///0x644 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 17 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr17(&self) -> &MPCBB2_PRIVCFGR17 {
+        &self.mpcbb2_privcfgr17
+    }
+    ///0x648 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 18 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr18(&self) -> &MPCBB2_PRIVCFGR18 {
+        &self.mpcbb2_privcfgr18
+    }
+    ///0x64c - GTZC1 SRAM2 MPCBB privileged configuration for super-block 19 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr19(&self) -> &MPCBB2_PRIVCFGR19 {
+        &self.mpcbb2_privcfgr19
+    }
+    ///0x650 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 20 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr20(&self) -> &MPCBB2_PRIVCFGR20 {
+        &self.mpcbb2_privcfgr20
+    }
+    ///0x654 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 21 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr21(&self) -> &MPCBB2_PRIVCFGR21 {
+        &self.mpcbb2_privcfgr21
+    }
+    ///0x658 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 22 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr22(&self) -> &MPCBB2_PRIVCFGR22 {
+        &self.mpcbb2_privcfgr22
+    }
+    ///0x65c - GTZC1 SRAM2 MPCBB privileged configuration for super-block 23 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr23(&self) -> &MPCBB2_PRIVCFGR23 {
+        &self.mpcbb2_privcfgr23
+    }
+    ///0x660 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 24 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr24(&self) -> &MPCBB2_PRIVCFGR24 {
+        &self.mpcbb2_privcfgr24
+    }
+    ///0x664 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 25 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr25(&self) -> &MPCBB2_PRIVCFGR25 {
+        &self.mpcbb2_privcfgr25
+    }
+    ///0x668 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 26 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr26(&self) -> &MPCBB2_PRIVCFGR26 {
+        &self.mpcbb2_privcfgr26
+    }
+    ///0x66c - GTZC1 SRAM2 MPCBB privileged configuration for super-block 27 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr27(&self) -> &MPCBB2_PRIVCFGR27 {
+        &self.mpcbb2_privcfgr27
+    }
+    ///0x670 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 28 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr28(&self) -> &MPCBB2_PRIVCFGR28 {
+        &self.mpcbb2_privcfgr28
+    }
+    ///0x674 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 29 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr29(&self) -> &MPCBB2_PRIVCFGR29 {
+        &self.mpcbb2_privcfgr29
+    }
+    ///0x678 - GTZC1 SRAM2 MPCBB privileged configuration for super-block 30 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr30(&self) -> &MPCBB2_PRIVCFGR30 {
+        &self.mpcbb2_privcfgr30
+    }
+    ///0x67c - GTZC1 SRAM2 MPCBB privileged configuration for super-block 31 register
+    #[inline(always)]
+    pub const fn mpcbb2_privcfgr31(&self) -> &MPCBB2_PRIVCFGR31 {
+        &self.mpcbb2_privcfgr31
+    }
+}
+/**TZSC_PRIVCFGR1 (rw) register accessor: GTZC1 TZSC privilege configuration register 1
+
+You can [`read`](crate::Reg::read) this register and get [`tzsc_privcfgr1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`tzsc_privcfgr1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:TZSC_PRIVCFGR1)
+
+For information about available fields see [`mod@tzsc_privcfgr1`] module*/
+pub type TZSC_PRIVCFGR1 = crate::Reg<tzsc_privcfgr1::TZSC_PRIVCFGR1rs>;
+///GTZC1 TZSC privilege configuration register 1
+pub mod tzsc_privcfgr1;
+/**TZSC_PRIVCFGR2 (rw) register accessor: GTZC1 TZSC privilege configuration register 2
+
+You can [`read`](crate::Reg::read) this register and get [`tzsc_privcfgr2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`tzsc_privcfgr2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:TZSC_PRIVCFGR2)
+
+For information about available fields see [`mod@tzsc_privcfgr2`] module*/
+pub type TZSC_PRIVCFGR2 = crate::Reg<tzsc_privcfgr2::TZSC_PRIVCFGR2rs>;
+///GTZC1 TZSC privilege configuration register 2
+pub mod tzsc_privcfgr2;
+/**TZSC_PRIVCFGR3 (rw) register accessor: GTZC1 TZSC privilege configuration register 3
+
+You can [`read`](crate::Reg::read) this register and get [`tzsc_privcfgr3::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`tzsc_privcfgr3::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:TZSC_PRIVCFGR3)
+
+For information about available fields see [`mod@tzsc_privcfgr3`] module*/
+pub type TZSC_PRIVCFGR3 = crate::Reg<tzsc_privcfgr3::TZSC_PRIVCFGR3rs>;
+///GTZC1 TZSC privilege configuration register 3
+pub mod tzsc_privcfgr3;
+/**TZSC_MPCWM4ACFGR (rw) register accessor: GTZC1 TZSC BKPSRAM sub-region A watermark configuration register
+
+You can [`read`](crate::Reg::read) this register and get [`tzsc_mpcwm4acfgr::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`tzsc_mpcwm4acfgr::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:TZSC_MPCWM4ACFGR)
+
+For information about available fields see [`mod@tzsc_mpcwm4acfgr`] module*/
+pub type TZSC_MPCWM4ACFGR = crate::Reg<tzsc_mpcwm4acfgr::TZSC_MPCWM4ACFGRrs>;
+///GTZC1 TZSC BKPSRAM sub-region A watermark configuration register
+pub mod tzsc_mpcwm4acfgr;
+/**TZSC_MPCWM4AR (rw) register accessor: GTZC1 TZSC BKPSRAM sub-region A watermark register
+
+You can [`read`](crate::Reg::read) this register and get [`tzsc_mpcwm4ar::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`tzsc_mpcwm4ar::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:TZSC_MPCWM4AR)
+
+For information about available fields see [`mod@tzsc_mpcwm4ar`] module*/
+pub type TZSC_MPCWM4AR = crate::Reg<tzsc_mpcwm4ar::TZSC_MPCWM4ARrs>;
+///GTZC1 TZSC BKPSRAM sub-region A watermark register
+pub mod tzsc_mpcwm4ar;
+/**TZSC_MPCWM4BCFGR (rw) register accessor: GTZC1 TZSC BKPSRAM sub-region B watermark configuration register
+
+You can [`read`](crate::Reg::read) this register and get [`tzsc_mpcwm4bcfgr::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`tzsc_mpcwm4bcfgr::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:TZSC_MPCWM4BCFGR)
+
+For information about available fields see [`mod@tzsc_mpcwm4bcfgr`] module*/
+pub type TZSC_MPCWM4BCFGR = crate::Reg<tzsc_mpcwm4bcfgr::TZSC_MPCWM4BCFGRrs>;
+///GTZC1 TZSC BKPSRAM sub-region B watermark configuration register
+pub mod tzsc_mpcwm4bcfgr;
+/**TZSC_MPCWM4BR (rw) register accessor: GTZC1 TZSC BKPSRAM sub-region B watermark register
+
+You can [`read`](crate::Reg::read) this register and get [`tzsc_mpcwm4br::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`tzsc_mpcwm4br::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:TZSC_MPCWM4BR)
+
+For information about available fields see [`mod@tzsc_mpcwm4br`] module*/
+pub type TZSC_MPCWM4BR = crate::Reg<tzsc_mpcwm4br::TZSC_MPCWM4BRrs>;
+///GTZC1 TZSC BKPSRAM sub-region B watermark register
+pub mod tzsc_mpcwm4br;
+/**MPCBB1_PRIVCFGR0 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 0 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR0)
+
+For information about available fields see [`mod@mpcbb1_privcfgr0`] module*/
+pub type MPCBB1_PRIVCFGR0 = crate::Reg<mpcbb1_privcfgr0::MPCBB1_PRIVCFGR0rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 0 register
+pub mod mpcbb1_privcfgr0;
+/**MPCBB1_PRIVCFGR1 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 1 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR1)
+
+For information about available fields see [`mod@mpcbb1_privcfgr1`] module*/
+pub type MPCBB1_PRIVCFGR1 = crate::Reg<mpcbb1_privcfgr1::MPCBB1_PRIVCFGR1rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 1 register
+pub mod mpcbb1_privcfgr1;
+/**MPCBB1_PRIVCFGR2 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 2 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR2)
+
+For information about available fields see [`mod@mpcbb1_privcfgr2`] module*/
+pub type MPCBB1_PRIVCFGR2 = crate::Reg<mpcbb1_privcfgr2::MPCBB1_PRIVCFGR2rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 2 register
+pub mod mpcbb1_privcfgr2;
+/**MPCBB1_PRIVCFGR3 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 3 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr3::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr3::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR3)
+
+For information about available fields see [`mod@mpcbb1_privcfgr3`] module*/
+pub type MPCBB1_PRIVCFGR3 = crate::Reg<mpcbb1_privcfgr3::MPCBB1_PRIVCFGR3rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 3 register
+pub mod mpcbb1_privcfgr3;
+/**MPCBB1_PRIVCFGR4 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 4 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr4::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr4::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR4)
+
+For information about available fields see [`mod@mpcbb1_privcfgr4`] module*/
+pub type MPCBB1_PRIVCFGR4 = crate::Reg<mpcbb1_privcfgr4::MPCBB1_PRIVCFGR4rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 4 register
+pub mod mpcbb1_privcfgr4;
+/**MPCBB1_PRIVCFGR5 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 5 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr5::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr5::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR5)
+
+For information about available fields see [`mod@mpcbb1_privcfgr5`] module*/
+pub type MPCBB1_PRIVCFGR5 = crate::Reg<mpcbb1_privcfgr5::MPCBB1_PRIVCFGR5rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 5 register
+pub mod mpcbb1_privcfgr5;
+/**MPCBB1_PRIVCFGR6 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 6 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr6::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr6::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR6)
+
+For information about available fields see [`mod@mpcbb1_privcfgr6`] module*/
+pub type MPCBB1_PRIVCFGR6 = crate::Reg<mpcbb1_privcfgr6::MPCBB1_PRIVCFGR6rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 6 register
+pub mod mpcbb1_privcfgr6;
+/**MPCBB1_PRIVCFGR7 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 7 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr7::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr7::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR7)
+
+For information about available fields see [`mod@mpcbb1_privcfgr7`] module*/
+pub type MPCBB1_PRIVCFGR7 = crate::Reg<mpcbb1_privcfgr7::MPCBB1_PRIVCFGR7rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 7 register
+pub mod mpcbb1_privcfgr7;
+/**MPCBB1_PRIVCFGR8 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 8 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr8::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr8::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR8)
+
+For information about available fields see [`mod@mpcbb1_privcfgr8`] module*/
+pub type MPCBB1_PRIVCFGR8 = crate::Reg<mpcbb1_privcfgr8::MPCBB1_PRIVCFGR8rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 8 register
+pub mod mpcbb1_privcfgr8;
+/**MPCBB1_PRIVCFGR9 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 9 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr9::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr9::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR9)
+
+For information about available fields see [`mod@mpcbb1_privcfgr9`] module*/
+pub type MPCBB1_PRIVCFGR9 = crate::Reg<mpcbb1_privcfgr9::MPCBB1_PRIVCFGR9rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 9 register
+pub mod mpcbb1_privcfgr9;
+/**MPCBB1_PRIVCFGR10 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 10 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr10::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr10::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR10)
+
+For information about available fields see [`mod@mpcbb1_privcfgr10`] module*/
+pub type MPCBB1_PRIVCFGR10 = crate::Reg<mpcbb1_privcfgr10::MPCBB1_PRIVCFGR10rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 10 register
+pub mod mpcbb1_privcfgr10;
+/**MPCBB1_PRIVCFGR11 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 11 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr11::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr11::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR11)
+
+For information about available fields see [`mod@mpcbb1_privcfgr11`] module*/
+pub type MPCBB1_PRIVCFGR11 = crate::Reg<mpcbb1_privcfgr11::MPCBB1_PRIVCFGR11rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 11 register
+pub mod mpcbb1_privcfgr11;
+/**MPCBB1_PRIVCFGR12 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 12 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr12::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr12::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR12)
+
+For information about available fields see [`mod@mpcbb1_privcfgr12`] module*/
+pub type MPCBB1_PRIVCFGR12 = crate::Reg<mpcbb1_privcfgr12::MPCBB1_PRIVCFGR12rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 12 register
+pub mod mpcbb1_privcfgr12;
+/**MPCBB1_PRIVCFGR13 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 13 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr13::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr13::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR13)
+
+For information about available fields see [`mod@mpcbb1_privcfgr13`] module*/
+pub type MPCBB1_PRIVCFGR13 = crate::Reg<mpcbb1_privcfgr13::MPCBB1_PRIVCFGR13rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 13 register
+pub mod mpcbb1_privcfgr13;
+/**MPCBB1_PRIVCFGR14 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 14 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr14::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr14::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR14)
+
+For information about available fields see [`mod@mpcbb1_privcfgr14`] module*/
+pub type MPCBB1_PRIVCFGR14 = crate::Reg<mpcbb1_privcfgr14::MPCBB1_PRIVCFGR14rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 14 register
+pub mod mpcbb1_privcfgr14;
+/**MPCBB1_PRIVCFGR15 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 15 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr15::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr15::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR15)
+
+For information about available fields see [`mod@mpcbb1_privcfgr15`] module*/
+pub type MPCBB1_PRIVCFGR15 = crate::Reg<mpcbb1_privcfgr15::MPCBB1_PRIVCFGR15rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 15 register
+pub mod mpcbb1_privcfgr15;
+/**MPCBB1_PRIVCFGR16 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 16 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr16::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr16::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR16)
+
+For information about available fields see [`mod@mpcbb1_privcfgr16`] module*/
+pub type MPCBB1_PRIVCFGR16 = crate::Reg<mpcbb1_privcfgr16::MPCBB1_PRIVCFGR16rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 16 register
+pub mod mpcbb1_privcfgr16;
+/**MPCBB1_PRIVCFGR17 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 17 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr17::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr17::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR17)
+
+For information about available fields see [`mod@mpcbb1_privcfgr17`] module*/
+pub type MPCBB1_PRIVCFGR17 = crate::Reg<mpcbb1_privcfgr17::MPCBB1_PRIVCFGR17rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 17 register
+pub mod mpcbb1_privcfgr17;
+/**MPCBB1_PRIVCFGR18 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 18 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr18::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr18::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR18)
+
+For information about available fields see [`mod@mpcbb1_privcfgr18`] module*/
+pub type MPCBB1_PRIVCFGR18 = crate::Reg<mpcbb1_privcfgr18::MPCBB1_PRIVCFGR18rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 18 register
+pub mod mpcbb1_privcfgr18;
+/**MPCBB1_PRIVCFGR19 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 19 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr19::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr19::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR19)
+
+For information about available fields see [`mod@mpcbb1_privcfgr19`] module*/
+pub type MPCBB1_PRIVCFGR19 = crate::Reg<mpcbb1_privcfgr19::MPCBB1_PRIVCFGR19rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 19 register
+pub mod mpcbb1_privcfgr19;
+/**MPCBB1_PRIVCFGR20 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 20 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr20::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr20::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR20)
+
+For information about available fields see [`mod@mpcbb1_privcfgr20`] module*/
+pub type MPCBB1_PRIVCFGR20 = crate::Reg<mpcbb1_privcfgr20::MPCBB1_PRIVCFGR20rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 20 register
+pub mod mpcbb1_privcfgr20;
+/**MPCBB1_PRIVCFGR21 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 21 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr21::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr21::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR21)
+
+For information about available fields see [`mod@mpcbb1_privcfgr21`] module*/
+pub type MPCBB1_PRIVCFGR21 = crate::Reg<mpcbb1_privcfgr21::MPCBB1_PRIVCFGR21rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 21 register
+pub mod mpcbb1_privcfgr21;
+/**MPCBB1_PRIVCFGR22 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 22 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr22::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr22::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR22)
+
+For information about available fields see [`mod@mpcbb1_privcfgr22`] module*/
+pub type MPCBB1_PRIVCFGR22 = crate::Reg<mpcbb1_privcfgr22::MPCBB1_PRIVCFGR22rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 22 register
+pub mod mpcbb1_privcfgr22;
+/**MPCBB1_PRIVCFGR23 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 23 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr23::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr23::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR23)
+
+For information about available fields see [`mod@mpcbb1_privcfgr23`] module*/
+pub type MPCBB1_PRIVCFGR23 = crate::Reg<mpcbb1_privcfgr23::MPCBB1_PRIVCFGR23rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 23 register
+pub mod mpcbb1_privcfgr23;
+/**MPCBB1_PRIVCFGR24 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 24 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr24::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr24::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR24)
+
+For information about available fields see [`mod@mpcbb1_privcfgr24`] module*/
+pub type MPCBB1_PRIVCFGR24 = crate::Reg<mpcbb1_privcfgr24::MPCBB1_PRIVCFGR24rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 24 register
+pub mod mpcbb1_privcfgr24;
+/**MPCBB1_PRIVCFGR25 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 25 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr25::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr25::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR25)
+
+For information about available fields see [`mod@mpcbb1_privcfgr25`] module*/
+pub type MPCBB1_PRIVCFGR25 = crate::Reg<mpcbb1_privcfgr25::MPCBB1_PRIVCFGR25rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 25 register
+pub mod mpcbb1_privcfgr25;
+/**MPCBB1_PRIVCFGR26 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 26 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr26::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr26::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR26)
+
+For information about available fields see [`mod@mpcbb1_privcfgr26`] module*/
+pub type MPCBB1_PRIVCFGR26 = crate::Reg<mpcbb1_privcfgr26::MPCBB1_PRIVCFGR26rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 26 register
+pub mod mpcbb1_privcfgr26;
+/**MPCBB1_PRIVCFGR27 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 27 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr27::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr27::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR27)
+
+For information about available fields see [`mod@mpcbb1_privcfgr27`] module*/
+pub type MPCBB1_PRIVCFGR27 = crate::Reg<mpcbb1_privcfgr27::MPCBB1_PRIVCFGR27rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 27 register
+pub mod mpcbb1_privcfgr27;
+/**MPCBB1_PRIVCFGR28 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 28 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr28::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr28::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR28)
+
+For information about available fields see [`mod@mpcbb1_privcfgr28`] module*/
+pub type MPCBB1_PRIVCFGR28 = crate::Reg<mpcbb1_privcfgr28::MPCBB1_PRIVCFGR28rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 28 register
+pub mod mpcbb1_privcfgr28;
+/**MPCBB1_PRIVCFGR29 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 29 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr29::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr29::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR29)
+
+For information about available fields see [`mod@mpcbb1_privcfgr29`] module*/
+pub type MPCBB1_PRIVCFGR29 = crate::Reg<mpcbb1_privcfgr29::MPCBB1_PRIVCFGR29rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 29 register
+pub mod mpcbb1_privcfgr29;
+/**MPCBB1_PRIVCFGR30 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 30 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr30::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr30::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR30)
+
+For information about available fields see [`mod@mpcbb1_privcfgr30`] module*/
+pub type MPCBB1_PRIVCFGR30 = crate::Reg<mpcbb1_privcfgr30::MPCBB1_PRIVCFGR30rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 30 register
+pub mod mpcbb1_privcfgr30;
+/**MPCBB1_PRIVCFGR31 (rw) register accessor: GTZC1 SRAM1 MPCBB privileged configuration for super-block 31 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb1_privcfgr31::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb1_privcfgr31::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB1_PRIVCFGR31)
+
+For information about available fields see [`mod@mpcbb1_privcfgr31`] module*/
+pub type MPCBB1_PRIVCFGR31 = crate::Reg<mpcbb1_privcfgr31::MPCBB1_PRIVCFGR31rs>;
+///GTZC1 SRAM1 MPCBB privileged configuration for super-block 31 register
+pub mod mpcbb1_privcfgr31;
+/**MPCBB2_PRIVCFGR0 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 0 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr0::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr0::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR0)
+
+For information about available fields see [`mod@mpcbb2_privcfgr0`] module*/
+pub type MPCBB2_PRIVCFGR0 = crate::Reg<mpcbb2_privcfgr0::MPCBB2_PRIVCFGR0rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 0 register
+pub mod mpcbb2_privcfgr0;
+/**MPCBB2_PRIVCFGR1 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 1 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr1::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr1::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR1)
+
+For information about available fields see [`mod@mpcbb2_privcfgr1`] module*/
+pub type MPCBB2_PRIVCFGR1 = crate::Reg<mpcbb2_privcfgr1::MPCBB2_PRIVCFGR1rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 1 register
+pub mod mpcbb2_privcfgr1;
+/**MPCBB2_PRIVCFGR2 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 2 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr2::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr2::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR2)
+
+For information about available fields see [`mod@mpcbb2_privcfgr2`] module*/
+pub type MPCBB2_PRIVCFGR2 = crate::Reg<mpcbb2_privcfgr2::MPCBB2_PRIVCFGR2rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 2 register
+pub mod mpcbb2_privcfgr2;
+/**MPCBB2_PRIVCFGR3 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 3 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr3::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr3::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR3)
+
+For information about available fields see [`mod@mpcbb2_privcfgr3`] module*/
+pub type MPCBB2_PRIVCFGR3 = crate::Reg<mpcbb2_privcfgr3::MPCBB2_PRIVCFGR3rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 3 register
+pub mod mpcbb2_privcfgr3;
+/**MPCBB2_PRIVCFGR4 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 4 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr4::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr4::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR4)
+
+For information about available fields see [`mod@mpcbb2_privcfgr4`] module*/
+pub type MPCBB2_PRIVCFGR4 = crate::Reg<mpcbb2_privcfgr4::MPCBB2_PRIVCFGR4rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 4 register
+pub mod mpcbb2_privcfgr4;
+/**MPCBB2_PRIVCFGR5 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 5 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr5::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr5::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR5)
+
+For information about available fields see [`mod@mpcbb2_privcfgr5`] module*/
+pub type MPCBB2_PRIVCFGR5 = crate::Reg<mpcbb2_privcfgr5::MPCBB2_PRIVCFGR5rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 5 register
+pub mod mpcbb2_privcfgr5;
+/**MPCBB2_PRIVCFGR6 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 6 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr6::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr6::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR6)
+
+For information about available fields see [`mod@mpcbb2_privcfgr6`] module*/
+pub type MPCBB2_PRIVCFGR6 = crate::Reg<mpcbb2_privcfgr6::MPCBB2_PRIVCFGR6rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 6 register
+pub mod mpcbb2_privcfgr6;
+/**MPCBB2_PRIVCFGR7 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 7 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr7::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr7::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR7)
+
+For information about available fields see [`mod@mpcbb2_privcfgr7`] module*/
+pub type MPCBB2_PRIVCFGR7 = crate::Reg<mpcbb2_privcfgr7::MPCBB2_PRIVCFGR7rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 7 register
+pub mod mpcbb2_privcfgr7;
+/**MPCBB2_PRIVCFGR8 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 8 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr8::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr8::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR8)
+
+For information about available fields see [`mod@mpcbb2_privcfgr8`] module*/
+pub type MPCBB2_PRIVCFGR8 = crate::Reg<mpcbb2_privcfgr8::MPCBB2_PRIVCFGR8rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 8 register
+pub mod mpcbb2_privcfgr8;
+/**MPCBB2_PRIVCFGR9 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 9 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr9::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr9::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR9)
+
+For information about available fields see [`mod@mpcbb2_privcfgr9`] module*/
+pub type MPCBB2_PRIVCFGR9 = crate::Reg<mpcbb2_privcfgr9::MPCBB2_PRIVCFGR9rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 9 register
+pub mod mpcbb2_privcfgr9;
+/**MPCBB2_PRIVCFGR10 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 10 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr10::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr10::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR10)
+
+For information about available fields see [`mod@mpcbb2_privcfgr10`] module*/
+pub type MPCBB2_PRIVCFGR10 = crate::Reg<mpcbb2_privcfgr10::MPCBB2_PRIVCFGR10rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 10 register
+pub mod mpcbb2_privcfgr10;
+/**MPCBB2_PRIVCFGR11 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 11 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr11::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr11::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR11)
+
+For information about available fields see [`mod@mpcbb2_privcfgr11`] module*/
+pub type MPCBB2_PRIVCFGR11 = crate::Reg<mpcbb2_privcfgr11::MPCBB2_PRIVCFGR11rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 11 register
+pub mod mpcbb2_privcfgr11;
+/**MPCBB2_PRIVCFGR12 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 12 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr12::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr12::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR12)
+
+For information about available fields see [`mod@mpcbb2_privcfgr12`] module*/
+pub type MPCBB2_PRIVCFGR12 = crate::Reg<mpcbb2_privcfgr12::MPCBB2_PRIVCFGR12rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 12 register
+pub mod mpcbb2_privcfgr12;
+/**MPCBB2_PRIVCFGR13 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 13 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr13::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr13::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR13)
+
+For information about available fields see [`mod@mpcbb2_privcfgr13`] module*/
+pub type MPCBB2_PRIVCFGR13 = crate::Reg<mpcbb2_privcfgr13::MPCBB2_PRIVCFGR13rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 13 register
+pub mod mpcbb2_privcfgr13;
+/**MPCBB2_PRIVCFGR14 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 14 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr14::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr14::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR14)
+
+For information about available fields see [`mod@mpcbb2_privcfgr14`] module*/
+pub type MPCBB2_PRIVCFGR14 = crate::Reg<mpcbb2_privcfgr14::MPCBB2_PRIVCFGR14rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 14 register
+pub mod mpcbb2_privcfgr14;
+/**MPCBB2_PRIVCFGR15 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 15 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr15::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr15::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR15)
+
+For information about available fields see [`mod@mpcbb2_privcfgr15`] module*/
+pub type MPCBB2_PRIVCFGR15 = crate::Reg<mpcbb2_privcfgr15::MPCBB2_PRIVCFGR15rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 15 register
+pub mod mpcbb2_privcfgr15;
+/**MPCBB2_PRIVCFGR16 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 16 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr16::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr16::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR16)
+
+For information about available fields see [`mod@mpcbb2_privcfgr16`] module*/
+pub type MPCBB2_PRIVCFGR16 = crate::Reg<mpcbb2_privcfgr16::MPCBB2_PRIVCFGR16rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 16 register
+pub mod mpcbb2_privcfgr16;
+/**MPCBB2_PRIVCFGR17 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 17 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr17::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr17::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR17)
+
+For information about available fields see [`mod@mpcbb2_privcfgr17`] module*/
+pub type MPCBB2_PRIVCFGR17 = crate::Reg<mpcbb2_privcfgr17::MPCBB2_PRIVCFGR17rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 17 register
+pub mod mpcbb2_privcfgr17;
+/**MPCBB2_PRIVCFGR18 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 18 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr18::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr18::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR18)
+
+For information about available fields see [`mod@mpcbb2_privcfgr18`] module*/
+pub type MPCBB2_PRIVCFGR18 = crate::Reg<mpcbb2_privcfgr18::MPCBB2_PRIVCFGR18rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 18 register
+pub mod mpcbb2_privcfgr18;
+/**MPCBB2_PRIVCFGR19 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 19 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr19::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr19::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR19)
+
+For information about available fields see [`mod@mpcbb2_privcfgr19`] module*/
+pub type MPCBB2_PRIVCFGR19 = crate::Reg<mpcbb2_privcfgr19::MPCBB2_PRIVCFGR19rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 19 register
+pub mod mpcbb2_privcfgr19;
+/**MPCBB2_PRIVCFGR20 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 20 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr20::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr20::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR20)
+
+For information about available fields see [`mod@mpcbb2_privcfgr20`] module*/
+pub type MPCBB2_PRIVCFGR20 = crate::Reg<mpcbb2_privcfgr20::MPCBB2_PRIVCFGR20rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 20 register
+pub mod mpcbb2_privcfgr20;
+/**MPCBB2_PRIVCFGR21 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 21 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr21::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr21::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR21)
+
+For information about available fields see [`mod@mpcbb2_privcfgr21`] module*/
+pub type MPCBB2_PRIVCFGR21 = crate::Reg<mpcbb2_privcfgr21::MPCBB2_PRIVCFGR21rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 21 register
+pub mod mpcbb2_privcfgr21;
+/**MPCBB2_PRIVCFGR22 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 22 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr22::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr22::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR22)
+
+For information about available fields see [`mod@mpcbb2_privcfgr22`] module*/
+pub type MPCBB2_PRIVCFGR22 = crate::Reg<mpcbb2_privcfgr22::MPCBB2_PRIVCFGR22rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 22 register
+pub mod mpcbb2_privcfgr22;
+/**MPCBB2_PRIVCFGR23 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 23 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr23::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr23::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR23)
+
+For information about available fields see [`mod@mpcbb2_privcfgr23`] module*/
+pub type MPCBB2_PRIVCFGR23 = crate::Reg<mpcbb2_privcfgr23::MPCBB2_PRIVCFGR23rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 23 register
+pub mod mpcbb2_privcfgr23;
+/**MPCBB2_PRIVCFGR24 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 24 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr24::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr24::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR24)
+
+For information about available fields see [`mod@mpcbb2_privcfgr24`] module*/
+pub type MPCBB2_PRIVCFGR24 = crate::Reg<mpcbb2_privcfgr24::MPCBB2_PRIVCFGR24rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 24 register
+pub mod mpcbb2_privcfgr24;
+/**MPCBB2_PRIVCFGR25 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 25 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr25::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr25::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR25)
+
+For information about available fields see [`mod@mpcbb2_privcfgr25`] module*/
+pub type MPCBB2_PRIVCFGR25 = crate::Reg<mpcbb2_privcfgr25::MPCBB2_PRIVCFGR25rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 25 register
+pub mod mpcbb2_privcfgr25;
+/**MPCBB2_PRIVCFGR26 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 26 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr26::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr26::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR26)
+
+For information about available fields see [`mod@mpcbb2_privcfgr26`] module*/
+pub type MPCBB2_PRIVCFGR26 = crate::Reg<mpcbb2_privcfgr26::MPCBB2_PRIVCFGR26rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 26 register
+pub mod mpcbb2_privcfgr26;
+/**MPCBB2_PRIVCFGR27 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 27 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr27::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr27::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR27)
+
+For information about available fields see [`mod@mpcbb2_privcfgr27`] module*/
+pub type MPCBB2_PRIVCFGR27 = crate::Reg<mpcbb2_privcfgr27::MPCBB2_PRIVCFGR27rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 27 register
+pub mod mpcbb2_privcfgr27;
+/**MPCBB2_PRIVCFGR28 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 28 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr28::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr28::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR28)
+
+For information about available fields see [`mod@mpcbb2_privcfgr28`] module*/
+pub type MPCBB2_PRIVCFGR28 = crate::Reg<mpcbb2_privcfgr28::MPCBB2_PRIVCFGR28rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 28 register
+pub mod mpcbb2_privcfgr28;
+/**MPCBB2_PRIVCFGR29 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 29 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr29::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr29::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR29)
+
+For information about available fields see [`mod@mpcbb2_privcfgr29`] module*/
+pub type MPCBB2_PRIVCFGR29 = crate::Reg<mpcbb2_privcfgr29::MPCBB2_PRIVCFGR29rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 29 register
+pub mod mpcbb2_privcfgr29;
+/**MPCBB2_PRIVCFGR30 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 30 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr30::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr30::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR30)
+
+For information about available fields see [`mod@mpcbb2_privcfgr30`] module*/
+pub type MPCBB2_PRIVCFGR30 = crate::Reg<mpcbb2_privcfgr30::MPCBB2_PRIVCFGR30rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 30 register
+pub mod mpcbb2_privcfgr30;
+/**MPCBB2_PRIVCFGR31 (rw) register accessor: GTZC1 SRAM2 MPCBB privileged configuration for super-block 31 register
+
+You can [`read`](crate::Reg::read) this register and get [`mpcbb2_privcfgr31::R`]. You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`mpcbb2_privcfgr31::W`]. You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C562.html#GTZC1:MPCBB2_PRIVCFGR31)
+
+For information about available fields see [`mod@mpcbb2_privcfgr31`] module*/
+pub type MPCBB2_PRIVCFGR31 = crate::Reg<mpcbb2_privcfgr31::MPCBB2_PRIVCFGR31rs>;
+///GTZC1 SRAM2 MPCBB privileged configuration for super-block 31 register
+pub mod mpcbb2_privcfgr31;

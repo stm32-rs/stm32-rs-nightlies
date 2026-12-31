@@ -1,0 +1,61 @@
+///Register `CHEP_TXRXBD_n` reader
+pub type R = crate::R<CHEP_TXRXBD_Nrs>;
+///Register `CHEP_TXRXBD_n` writer
+pub type W = crate::W<CHEP_TXRXBD_Nrs>;
+///Field `ADDR_TX` reader - Transmission buffer address
+pub type ADDR_TX_R = crate::FieldReader<u16>;
+///Field `ADDR_TX` writer - Transmission buffer address
+pub type ADDR_TX_W<'a, REG> = crate::FieldWriter<'a, REG, 16, u16>;
+///Field `COUNT_TX` reader - Transmission byte count
+pub type COUNT_TX_R = crate::FieldReader<u16>;
+///Field `COUNT_TX` writer - Transmission byte count
+pub type COUNT_TX_W<'a, REG> = crate::FieldWriter<'a, REG, 10, u16>;
+impl R {
+    ///Bits 0:15 - Transmission buffer address
+    #[inline(always)]
+    pub fn addr_tx(&self) -> ADDR_TX_R {
+        ADDR_TX_R::new((self.bits & 0xffff) as u16)
+    }
+    ///Bits 16:25 - Transmission byte count
+    #[inline(always)]
+    pub fn count_tx(&self) -> COUNT_TX_R {
+        COUNT_TX_R::new(((self.bits >> 16) & 0x03ff) as u16)
+    }
+}
+impl core::fmt::Debug for R {
+    fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
+        f.debug_struct("CHEP_TXRXBD_n")
+            .field("addr_tx", &self.addr_tx())
+            .field("count_tx", &self.count_tx())
+            .finish()
+    }
+}
+impl W {
+    ///Bits 0:15 - Transmission buffer address
+    #[inline(always)]
+    pub fn addr_tx(&mut self) -> ADDR_TX_W<'_, CHEP_TXRXBD_Nrs> {
+        ADDR_TX_W::new(self, 0)
+    }
+    ///Bits 16:25 - Transmission byte count
+    #[inline(always)]
+    pub fn count_tx(&mut self) -> COUNT_TX_W<'_, CHEP_TXRXBD_Nrs> {
+        COUNT_TX_W::new(self, 16)
+    }
+}
+/**
+
+You can [`read`](crate::Reg::read) this register and get [`chep_txrxbd_n::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`chep_txrxbd_n::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C542.html#USB:CHEP_TXRXBD_n)*/
+pub struct CHEP_TXRXBD_Nrs;
+impl crate::RegisterSpec for CHEP_TXRXBD_Nrs {
+    type Ux = u32;
+}
+///`read()` method returns [`chep_txrxbd_n::R`](R) reader structure
+impl crate::Readable for CHEP_TXRXBD_Nrs {}
+///`write(|w| ..)` method takes [`chep_txrxbd_n::W`](W) writer structure
+impl crate::Writable for CHEP_TXRXBD_Nrs {
+    type Safety = crate::Unsafe;
+}
+///`reset()` method sets CHEP_TXRXBD_n to value 0
+impl crate::Resettable for CHEP_TXRXBD_Nrs {}

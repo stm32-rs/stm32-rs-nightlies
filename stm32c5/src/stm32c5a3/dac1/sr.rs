@@ -1,0 +1,78 @@
+///Register `SR` reader
+pub type R = crate::R<SRrs>;
+///Register `SR` writer
+pub type W = crate::W<SRrs>;
+///Field `DAC1RDY` reader - DAC channel1 ready status bit
+pub type DAC1RDY_R = crate::BitReader;
+///Field `DORSTAT1` reader - DAC channel1 output register status bit
+pub type DORSTAT1_R = crate::BitReader;
+///Field `DMAUDR1` reader - DAC channel1 DMA underrun flag
+pub type DMAUDR1_R = crate::BitReader;
+///Field `DMAUDR1` writer - DAC channel1 DMA underrun flag
+pub type DMAUDR1_W<'a, REG> = crate::BitWriter<'a, REG>;
+///Field `CAL_FLAG1` reader - DAC channel1 calibration offset status
+pub type CAL_FLAG1_R = crate::BitReader;
+///Field `BWST1` reader - DAC channel1 busy writing sample time flag
+pub type BWST1_R = crate::BitReader;
+impl R {
+    ///Bit 11 - DAC channel1 ready status bit
+    #[inline(always)]
+    pub fn dac1rdy(&self) -> DAC1RDY_R {
+        DAC1RDY_R::new(((self.bits >> 11) & 1) != 0)
+    }
+    ///Bit 12 - DAC channel1 output register status bit
+    #[inline(always)]
+    pub fn dorstat1(&self) -> DORSTAT1_R {
+        DORSTAT1_R::new(((self.bits >> 12) & 1) != 0)
+    }
+    ///Bit 13 - DAC channel1 DMA underrun flag
+    #[inline(always)]
+    pub fn dmaudr1(&self) -> DMAUDR1_R {
+        DMAUDR1_R::new(((self.bits >> 13) & 1) != 0)
+    }
+    ///Bit 14 - DAC channel1 calibration offset status
+    #[inline(always)]
+    pub fn cal_flag1(&self) -> CAL_FLAG1_R {
+        CAL_FLAG1_R::new(((self.bits >> 14) & 1) != 0)
+    }
+    ///Bit 15 - DAC channel1 busy writing sample time flag
+    #[inline(always)]
+    pub fn bwst1(&self) -> BWST1_R {
+        BWST1_R::new(((self.bits >> 15) & 1) != 0)
+    }
+}
+impl core::fmt::Debug for R {
+    fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
+        f.debug_struct("SR")
+            .field("dac1rdy", &self.dac1rdy())
+            .field("dorstat1", &self.dorstat1())
+            .field("dmaudr1", &self.dmaudr1())
+            .field("cal_flag1", &self.cal_flag1())
+            .field("bwst1", &self.bwst1())
+            .finish()
+    }
+}
+impl W {
+    ///Bit 13 - DAC channel1 DMA underrun flag
+    #[inline(always)]
+    pub fn dmaudr1(&mut self) -> DMAUDR1_W<'_, SRrs> {
+        DMAUDR1_W::new(self, 13)
+    }
+}
+/**DAC status register
+
+You can [`read`](crate::Reg::read) this register and get [`sr::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`sr::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C5A3.html#DAC1:SR)*/
+pub struct SRrs;
+impl crate::RegisterSpec for SRrs {
+    type Ux = u32;
+}
+///`read()` method returns [`sr::R`](R) reader structure
+impl crate::Readable for SRrs {}
+///`write(|w| ..)` method takes [`sr::W`](W) writer structure
+impl crate::Writable for SRrs {
+    type Safety = crate::Unsafe;
+}
+///`reset()` method sets SR to value 0
+impl crate::Resettable for SRrs {}

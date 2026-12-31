@@ -1,0 +1,119 @@
+///Register `OPTSR_CUR` reader
+pub type R = crate::R<OPTSR_CURrs>;
+///Field `IWDG_SW` reader - IWDG control mode option status bit
+pub type IWDG_SW_R = crate::BitReader;
+///Field `WWDG_SW` reader - WWDG control mode option status bit
+pub type WWDG_SW_R = crate::BitReader;
+///Field `NRST_STOP` reader - Core domain Stop entry reset option status bit
+pub type NRST_STOP_R = crate::BitReader;
+///Field `NRST_STDBY` reader - Core domain Standby entry reset option status bit
+pub type NRST_STDBY_R = crate::BitReader;
+///Field `RDP_LEVEL` reader - RDP level code (based on Hamming 8,4).
+pub type RDP_LEVEL_R = crate::FieldReader;
+///Field `IWDG_STOP` reader - IWDG Stop mode freeze option status bit
+pub type IWDG_STOP_R = crate::BitReader;
+///Field `IWDG_STDBY` reader - IWDG Standby mode freeze option status bit
+pub type IWDG_STDBY_R = crate::BitReader;
+///Field `BOOT_SEL` reader - Boot 0 source selection
+pub type BOOT_SEL_R = crate::BitReader;
+///Field `BOOT0` reader - Boot 0 option bit
+pub type BOOT0_R = crate::BitReader;
+///Field `EDATA_EN` reader - Flash data area enable
+pub type EDATA_EN_R = crate::BitReader;
+///Field `DUAL_BANK` reader - Dual bank selection option status bit
+pub type DUAL_BANK_R = crate::BitReader;
+///Field `SWAP_BANK` reader - Bank swapping option status bit
+pub type SWAP_BANK_R = crate::BitReader;
+impl R {
+    ///Bit 3 - IWDG control mode option status bit
+    #[inline(always)]
+    pub fn iwdg_sw(&self) -> IWDG_SW_R {
+        IWDG_SW_R::new(((self.bits >> 3) & 1) != 0)
+    }
+    ///Bit 4 - WWDG control mode option status bit
+    #[inline(always)]
+    pub fn wwdg_sw(&self) -> WWDG_SW_R {
+        WWDG_SW_R::new(((self.bits >> 4) & 1) != 0)
+    }
+    ///Bit 6 - Core domain Stop entry reset option status bit
+    #[inline(always)]
+    pub fn nrst_stop(&self) -> NRST_STOP_R {
+        NRST_STOP_R::new(((self.bits >> 6) & 1) != 0)
+    }
+    ///Bit 7 - Core domain Standby entry reset option status bit
+    #[inline(always)]
+    pub fn nrst_stdby(&self) -> NRST_STDBY_R {
+        NRST_STDBY_R::new(((self.bits >> 7) & 1) != 0)
+    }
+    ///Bits 8:15 - RDP level code (based on Hamming 8,4).
+    #[inline(always)]
+    pub fn rdp_level(&self) -> RDP_LEVEL_R {
+        RDP_LEVEL_R::new(((self.bits >> 8) & 0xff) as u8)
+    }
+    ///Bit 20 - IWDG Stop mode freeze option status bit
+    #[inline(always)]
+    pub fn iwdg_stop(&self) -> IWDG_STOP_R {
+        IWDG_STOP_R::new(((self.bits >> 20) & 1) != 0)
+    }
+    ///Bit 21 - IWDG Standby mode freeze option status bit
+    #[inline(always)]
+    pub fn iwdg_stdby(&self) -> IWDG_STDBY_R {
+        IWDG_STDBY_R::new(((self.bits >> 21) & 1) != 0)
+    }
+    ///Bit 22 - Boot 0 source selection
+    #[inline(always)]
+    pub fn boot_sel(&self) -> BOOT_SEL_R {
+        BOOT_SEL_R::new(((self.bits >> 22) & 1) != 0)
+    }
+    ///Bit 23 - Boot 0 option bit
+    #[inline(always)]
+    pub fn boot0(&self) -> BOOT0_R {
+        BOOT0_R::new(((self.bits >> 23) & 1) != 0)
+    }
+    ///Bit 29 - Flash data area enable
+    #[inline(always)]
+    pub fn edata_en(&self) -> EDATA_EN_R {
+        EDATA_EN_R::new(((self.bits >> 29) & 1) != 0)
+    }
+    ///Bit 30 - Dual bank selection option status bit
+    #[inline(always)]
+    pub fn dual_bank(&self) -> DUAL_BANK_R {
+        DUAL_BANK_R::new(((self.bits >> 30) & 1) != 0)
+    }
+    ///Bit 31 - Bank swapping option status bit
+    #[inline(always)]
+    pub fn swap_bank(&self) -> SWAP_BANK_R {
+        SWAP_BANK_R::new(((self.bits >> 31) & 1) != 0)
+    }
+}
+impl core::fmt::Debug for R {
+    fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
+        f.debug_struct("OPTSR_CUR")
+            .field("iwdg_sw", &self.iwdg_sw())
+            .field("wwdg_sw", &self.wwdg_sw())
+            .field("nrst_stop", &self.nrst_stop())
+            .field("nrst_stdby", &self.nrst_stdby())
+            .field("rdp_level", &self.rdp_level())
+            .field("iwdg_stop", &self.iwdg_stop())
+            .field("iwdg_stdby", &self.iwdg_stdby())
+            .field("boot_sel", &self.boot_sel())
+            .field("boot0", &self.boot0())
+            .field("edata_en", &self.edata_en())
+            .field("dual_bank", &self.dual_bank())
+            .field("swap_bank", &self.swap_bank())
+            .finish()
+    }
+}
+/**FLASH option status register
+
+You can [`read`](crate::Reg::read) this register and get [`optsr_cur::R`](R). See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C551.html#FLASH:OPTSR_CUR)*/
+pub struct OPTSR_CURrs;
+impl crate::RegisterSpec for OPTSR_CURrs {
+    type Ux = u32;
+}
+///`read()` method returns [`optsr_cur::R`](R) reader structure
+impl crate::Readable for OPTSR_CURrs {}
+///`reset()` method sets OPTSR_CUR to value 0
+impl crate::Resettable for OPTSR_CURrs {}

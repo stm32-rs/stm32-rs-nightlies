@@ -1,0 +1,133 @@
+///Register `SR` reader
+pub type R = crate::R<SRrs>;
+///Register `SR` writer
+pub type W = crate::W<SRrs>;
+///Busy flag
+pub use crate::stm32g081::spi1::sr::BSYR;
+///Field `BSY` reader - Busy flag
+pub use crate::stm32g081::spi1::sr::BSY_R;
+///CRC error flag
+pub use crate::stm32g081::spi1::sr::CRCERRR;
+///CRC error flag
+pub use crate::stm32g081::spi1::sr::CRCERRW;
+///Field `CRCERR` reader - CRC error flag
+pub use crate::stm32g081::spi1::sr::CRCERR_R;
+///Field `CRCERR` writer - CRC error flag
+pub use crate::stm32g081::spi1::sr::CRCERR_W;
+///Frame format error
+pub use crate::stm32g081::spi1::sr::FRER;
+///Field `FRE` reader - Frame format error
+pub use crate::stm32g081::spi1::sr::FRE_R;
+///FIFO reception level
+pub use crate::stm32g081::spi1::sr::FRLVLR;
+///Field `FRLVL` reader - FIFO reception level
+pub use crate::stm32g081::spi1::sr::FRLVL_R;
+///FIFO transmission level
+pub use crate::stm32g081::spi1::sr::FTLVLR;
+///Field `FTLVL` reader - FIFO transmission level
+pub use crate::stm32g081::spi1::sr::FTLVL_R;
+///Mode fault
+pub use crate::stm32g081::spi1::sr::MODFR;
+///Field `MODF` reader - Mode fault
+pub use crate::stm32g081::spi1::sr::MODF_R;
+///Overrun flag
+pub use crate::stm32g081::spi1::sr::OVRR;
+///Field `OVR` reader - Overrun flag
+pub use crate::stm32g081::spi1::sr::OVR_R;
+///Receive buffer not empty
+pub use crate::stm32g081::spi1::sr::RXNE;
+///Field `RXNE` reader - Receive buffer not empty
+pub use crate::stm32g081::spi1::sr::RXNE_R;
+///Transmit buffer empty
+pub use crate::stm32g081::spi1::sr::TXE;
+///Field `TXE` reader - Transmit buffer empty
+pub use crate::stm32g081::spi1::sr::TXE_R;
+impl R {
+    ///Bit 0 - Receive buffer not empty
+    #[inline(always)]
+    pub fn rxne(&self) -> RXNE_R {
+        RXNE_R::new((self.bits & 1) != 0)
+    }
+    ///Bit 1 - Transmit buffer empty
+    #[inline(always)]
+    pub fn txe(&self) -> TXE_R {
+        TXE_R::new(((self.bits >> 1) & 1) != 0)
+    }
+    ///Bit 4 - CRC error flag
+    #[inline(always)]
+    pub fn crcerr(&self) -> CRCERR_R {
+        CRCERR_R::new(((self.bits >> 4) & 1) != 0)
+    }
+    ///Bit 5 - Mode fault
+    #[inline(always)]
+    pub fn modf(&self) -> MODF_R {
+        MODF_R::new(((self.bits >> 5) & 1) != 0)
+    }
+    ///Bit 6 - Overrun flag
+    #[inline(always)]
+    pub fn ovr(&self) -> OVR_R {
+        OVR_R::new(((self.bits >> 6) & 1) != 0)
+    }
+    ///Bit 7 - Busy flag
+    #[inline(always)]
+    pub fn bsy(&self) -> BSY_R {
+        BSY_R::new(((self.bits >> 7) & 1) != 0)
+    }
+    ///Bit 8 - Frame format error
+    #[inline(always)]
+    pub fn fre(&self) -> FRE_R {
+        FRE_R::new(((self.bits >> 8) & 1) != 0)
+    }
+    ///Bits 9:10 - FIFO reception level
+    #[inline(always)]
+    pub fn frlvl(&self) -> FRLVL_R {
+        FRLVL_R::new(((self.bits >> 9) & 3) as u8)
+    }
+    ///Bits 11:12 - FIFO transmission level
+    #[inline(always)]
+    pub fn ftlvl(&self) -> FTLVL_R {
+        FTLVL_R::new(((self.bits >> 11) & 3) as u8)
+    }
+}
+impl core::fmt::Debug for R {
+    fn fmt(&self, f: &mut core::fmt::Formatter) -> core::fmt::Result {
+        f.debug_struct("SR")
+            .field("rxne", &self.rxne())
+            .field("txe", &self.txe())
+            .field("crcerr", &self.crcerr())
+            .field("modf", &self.modf())
+            .field("ovr", &self.ovr())
+            .field("bsy", &self.bsy())
+            .field("fre", &self.fre())
+            .field("frlvl", &self.frlvl())
+            .field("ftlvl", &self.ftlvl())
+            .finish()
+    }
+}
+impl W {
+    ///Bit 4 - CRC error flag
+    #[inline(always)]
+    pub fn crcerr(&mut self) -> CRCERR_W<'_, SRrs> {
+        CRCERR_W::new(self, 4)
+    }
+}
+/**status register
+
+You can [`read`](crate::Reg::read) this register and get [`sr::R`](R). You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`sr::W`](W). You can also [`modify`](crate::Reg::modify) this register. See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32G081.html#SPI2:SR)*/
+pub struct SRrs;
+impl crate::RegisterSpec for SRrs {
+    type Ux = u16;
+}
+///`read()` method returns [`sr::R`](R) reader structure
+impl crate::Readable for SRrs {}
+///`write(|w| ..)` method takes [`sr::W`](W) writer structure
+impl crate::Writable for SRrs {
+    type Safety = crate::Unsafe;
+    const ZERO_TO_MODIFY_FIELDS_BITMAP: u16 = 0x10;
+}
+///`reset()` method sets SR to value 0x02
+impl crate::Resettable for SRrs {
+    const RESET_VALUE: u16 = 0x02;
+}

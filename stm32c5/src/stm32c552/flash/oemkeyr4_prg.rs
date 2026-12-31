@@ -1,0 +1,31 @@
+///Register `OEMKEYR4_PRG` writer
+pub type W = crate::W<OEMKEYR4_PRGrs>;
+///Field `OEMKEY` writer - Most significants bytes of OEMKEY
+pub type OEMKEY_W<'a, REG> = crate::FieldWriter<'a, REG, 32, u32>;
+impl core::fmt::Debug for crate::generic::Reg<OEMKEYR4_PRGrs> {
+    fn fmt(&self, f: &mut core::fmt::Formatter<'_>) -> core::fmt::Result {
+        write!(f, "(not readable)")
+    }
+}
+impl W {
+    ///Bits 0:31 - Most significants bytes of OEMKEY
+    #[inline(always)]
+    pub fn oemkey(&mut self) -> OEMKEY_W<'_, OEMKEYR4_PRGrs> {
+        OEMKEY_W::new(self, 0)
+    }
+}
+/**FLASH OEM Key register 4
+
+You can [`reset`](crate::Reg::reset), [`write`](crate::Reg::write), [`write_with_zero`](crate::Reg::write_with_zero) this register using [`oemkeyr4_prg::W`](W). See [API](https://docs.rs/svd2rust/#read--modify--write-api).
+
+See register [structure](https://stm32-rs.github.io/stm32-rs/STM32C552.html#FLASH:OEMKEYR4_PRG)*/
+pub struct OEMKEYR4_PRGrs;
+impl crate::RegisterSpec for OEMKEYR4_PRGrs {
+    type Ux = u32;
+}
+///`write(|w| ..)` method takes [`oemkeyr4_prg::W`](W) writer structure
+impl crate::Writable for OEMKEYR4_PRGrs {
+    type Safety = crate::Unsafe;
+}
+///`reset()` method sets OEMKEYR4_PRG to value 0
+impl crate::Resettable for OEMKEYR4_PRGrs {}
